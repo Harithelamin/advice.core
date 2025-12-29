@@ -1,0 +1,7 @@
+2021-09-10T22:15:23.7440993+02:00  [INF] Application started. Press Ctrl+C to shut down. (dcaefe54)
+2021-09-10T22:15:23.7571534+02:00  [INF] Hosting environment: "Development" (c3307c92)
+2021-09-10T22:15:23.7590860+02:00  [INF] Content root path: "C:\Users\Harith\source\repos\KundeApp2-med-DB 2\KundeApp2" (b5d60022)
+2021-09-10T22:15:24.1526569+02:00 80000007-0004-ff00-b63f-84710c7967bb [INF] Innloggingen feilet for brukerAdmin (ab11f5de)
+2021-09-10T22:48:37.0759737+02:00  [INF] Application started. Press Ctrl+C to shut down. (dcaefe54)
+2021-09-10T22:48:37.0865842+02:00  [INF] Hosting environment: "Development" (c3307c92)
+2021-09-10T22:48:37.0887067+02:00  [INF] Content root path: "C:\Users\Harith\source\repos\KundeApp2-med-DB 2\KundeApp2" (b5d60022)

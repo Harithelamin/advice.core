@@ -1,0 +1,6 @@
+@advice.core_HostAddress = http://localhost:5240
+
+GET {{advice.core_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

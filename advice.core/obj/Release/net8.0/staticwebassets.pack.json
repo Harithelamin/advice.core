@@ -1,0 +1,133 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\3rdpartylicenses.txt",
+      "PackagePath": "staticwebassets\\3rdpartylicenses.txt"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\assets\\i18n\\ar.json",
+      "PackagePath": "staticwebassets\\assets\\i18n\\ar.json"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\assets\\i18n\\en.json",
+      "PackagePath": "staticwebassets\\assets\\i18n\\en.json"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\assets\\i18n\\test.txt",
+      "PackagePath": "staticwebassets\\assets\\i18n\\test.txt"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\assets\\icons\\ar.png",
+      "PackagePath": "staticwebassets\\assets\\icons\\ar.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\assets\\icons\\en.png",
+      "PackagePath": "staticwebassets\\assets\\icons\\en.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\assets\\img\\logo.png",
+      "PackagePath": "staticwebassets\\assets\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\assets\\logo.PNG",
+      "PackagePath": "staticwebassets\\assets\\logo.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\assets\\pdf\\owner-info.pdf",
+      "PackagePath": "staticwebassets\\assets\\pdf\\owner-info.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\assets\\test.txt",
+      "PackagePath": "staticwebassets\\assets\\test.txt"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\browser\\assets\\i18n\\ar.json",
+      "PackagePath": "staticwebassets\\browser\\assets\\i18n\\ar.json"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\browser\\assets\\i18n\\en.json",
+      "PackagePath": "staticwebassets\\browser\\assets\\i18n\\en.json"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\browser\\assets\\i18n\\test.txt",
+      "PackagePath": "staticwebassets\\browser\\assets\\i18n\\test.txt"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\browser\\assets\\icons\\ar.png",
+      "PackagePath": "staticwebassets\\browser\\assets\\icons\\ar.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\browser\\assets\\icons\\en.png",
+      "PackagePath": "staticwebassets\\browser\\assets\\icons\\en.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\browser\\assets\\img\\logo.png",
+      "PackagePath": "staticwebassets\\browser\\assets\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\browser\\assets\\logo.PNG",
+      "PackagePath": "staticwebassets\\browser\\assets\\logo.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\browser\\assets\\pdf\\owner-info.pdf",
+      "PackagePath": "staticwebassets\\browser\\assets\\pdf\\owner-info.pdf"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\browser\\assets\\test.txt",
+      "PackagePath": "staticwebassets\\browser\\assets\\test.txt"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\browser\\index.html",
+      "PackagePath": "staticwebassets\\browser\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\browser\\main-77GMRI6M.js",
+      "PackagePath": "staticwebassets\\browser\\main-77GMRI6M.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\browser\\polyfills-B6TNHZQ6.js",
+      "PackagePath": "staticwebassets\\browser\\polyfills-B6TNHZQ6.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\browser\\styles-VFY2WKWE.css",
+      "PackagePath": "staticwebassets\\browser\\styles-VFY2WKWE.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\main-77GMRI6M.js",
+      "PackagePath": "staticwebassets\\main-77GMRI6M.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\polyfills-B6TNHZQ6.js",
+      "PackagePath": "staticwebassets\\polyfills-B6TNHZQ6.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\prerendered-routes.json",
+      "PackagePath": "staticwebassets\\prerendered-routes.json"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\wwwroot\\styles-VFY2WKWE.css",
+      "PackagePath": "staticwebassets\\styles-VFY2WKWE.css"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.advice.core.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.build.advice.core.props",
+      "PackagePath": "build\\advice.core.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.advice.core.props",
+      "PackagePath": "buildMultiTargeting\\advice.core.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildTransitive.advice.core.props",
+      "PackagePath": "buildTransitive\\advice.core.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

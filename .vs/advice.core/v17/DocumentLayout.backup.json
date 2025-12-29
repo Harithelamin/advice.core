@@ -1,0 +1,648 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\advice.core.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\advice.core.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\dal\\contactusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\dal\\contactusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\dal\\icontactusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\dal\\icontactusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\contactusadmindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\contactusadmindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\dal\\systemcontekst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\dal\\systemcontekst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\contactusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\contactusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\dal\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\dal\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\dal\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\dal\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\controllers\\articlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\controllers\\articlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\dal\\dbinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\dal\\dbinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\dal\\booksrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\dal\\booksrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\createbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\createbookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\createarticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\createarticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\dal\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\dal\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\dal\\articlesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\dal\\articlesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\dal\\iarticlesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\dal\\iarticlesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\replydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\replydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\dal\\ibooksrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\dal\\ibooksrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\dal\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\dal\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\artitcle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\artitcle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\registeruserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\advice.core.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\advice.core.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\advice.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\advice.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|c:\\users\\lenovo\\source\\repos\\advice.core\\advice.core\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B6B0F65-2EB1-482F-B8E5-AEDDFEAC651F}|advice.core\\advice.core.csproj|solutionrelative:advice.core\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ContactUsAdminDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\ContactUsAdminDto.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\ContactUsAdminDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\ContactUsAdminDto.cs",
+              "RelativeToolTip": "advice.core\\Models\\ContactUsAdminDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T16:20:42.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Program.cs",
+              "RelativeDocumentMoniker": "advice.core\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Program.cs",
+              "RelativeToolTip": "advice.core\\Program.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAmwJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T04:28:52.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SystemContekst.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\SystemContekst.cs",
+              "RelativeDocumentMoniker": "advice.core\\DAL\\SystemContekst.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\SystemContekst.cs",
+              "RelativeToolTip": "advice.core\\DAL\\SystemContekst.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T03:55:48.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ContactUsDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\ContactUsDto.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\ContactUsDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\ContactUsDto.cs",
+              "RelativeToolTip": "advice.core\\Models\\ContactUsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T11:35:56.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "advice.core\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Properties\\launchSettings.json",
+              "RelativeToolTip": "advice.core\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-26T02:52:56.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\appsettings.json",
+              "RelativeDocumentMoniker": "advice.core\\appsettings.json",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\appsettings.json",
+              "RelativeToolTip": "advice.core\\appsettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwBcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-25T04:34:29.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "advice.core.http",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\advice.core.http",
+              "RelativeDocumentMoniker": "advice.core\\advice.core.http",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\advice.core.http",
+              "RelativeToolTip": "advice.core\\advice.core.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-28T12:28:06.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IContactUsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\IContactUsRepository.cs",
+              "RelativeDocumentMoniker": "advice.core\\DAL\\IContactUsRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\IContactUsRepository.cs",
+              "RelativeToolTip": "advice.core\\DAL\\IContactUsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T16:17:17.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ContactUsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\ContactUsRepository.cs",
+              "RelativeDocumentMoniker": "advice.core\\DAL\\ContactUsRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\ContactUsRepository.cs",
+              "RelativeToolTip": "advice.core\\DAL\\ContactUsRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T11:41:18.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "advice.core\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "advice.core\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T03:45:49.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ContactsController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Controllers\\ContactsController.cs",
+              "RelativeDocumentMoniker": "advice.core\\Controllers\\ContactsController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Controllers\\ContactsController.cs",
+              "RelativeToolTip": "advice.core\\Controllers\\ContactsController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAYwDkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T03:46:21.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\EmailSender.cs",
+              "RelativeDocumentMoniker": "advice.core\\DAL\\EmailSender.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\EmailSender.cs",
+              "RelativeToolTip": "advice.core\\DAL\\EmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:19:53.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateArticleDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\CreateArticleDto.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\CreateArticleDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\CreateArticleDto.cs",
+              "RelativeToolTip": "advice.core\\Models\\CreateArticleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T11:25:46.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IEmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\IEmailSender.cs",
+              "RelativeDocumentMoniker": "advice.core\\DAL\\IEmailSender.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\IEmailSender.cs",
+              "RelativeToolTip": "advice.core\\DAL\\IEmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:18:26.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\EmailSettings.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\EmailSettings.cs",
+              "RelativeToolTip": "advice.core\\Models\\EmailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:23:11.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateBookDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\CreateBookDto.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\CreateBookDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\CreateBookDto.cs",
+              "RelativeToolTip": "advice.core\\Models\\CreateBookDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T11:05:21.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ArticlesController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Controllers\\ArticlesController.cs",
+              "RelativeDocumentMoniker": "advice.core\\Controllers\\ArticlesController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Controllers\\ArticlesController.cs",
+              "RelativeToolTip": "advice.core\\Controllers\\ArticlesController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T11:50:48.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DBInit.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\DBInit.cs",
+              "RelativeDocumentMoniker": "advice.core\\DAL\\DBInit.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\DBInit.cs",
+              "RelativeToolTip": "advice.core\\DAL\\DBInit.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADEAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T03:55:24.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BooksRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\BooksRepository.cs",
+              "RelativeDocumentMoniker": "advice.core\\DAL\\BooksRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\BooksRepository.cs",
+              "RelativeToolTip": "advice.core\\DAL\\BooksRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T10:25:00.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\FileService.cs",
+              "RelativeDocumentMoniker": "advice.core\\DAL\\FileService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\FileService.cs",
+              "RelativeToolTip": "advice.core\\DAL\\FileService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T11:07:18.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\Book.cs",
+              "RelativeToolTip": "advice.core\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T10:20:29.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "advice.core\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "advice.core\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T03:47:26.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "advice.core\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "advice.core\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T04:12:37.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ReplyDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\ReplyDto.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\ReplyDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\ReplyDto.cs",
+              "RelativeToolTip": "advice.core\\Models\\ReplyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T11:39:08.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ArticlesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\ArticlesRepository.cs",
+              "RelativeDocumentMoniker": "advice.core\\DAL\\ArticlesRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\ArticlesRepository.cs",
+              "RelativeToolTip": "advice.core\\DAL\\ArticlesRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T11:27:03.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IArticlesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\IArticlesRepository.cs",
+              "RelativeDocumentMoniker": "advice.core\\DAL\\IArticlesRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\IArticlesRepository.cs",
+              "RelativeToolTip": "advice.core\\DAL\\IArticlesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T11:26:45.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IBooksRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\IBooksRepository.cs",
+              "RelativeDocumentMoniker": "advice.core\\DAL\\IBooksRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\IBooksRepository.cs",
+              "RelativeToolTip": "advice.core\\DAL\\IBooksRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T10:24:40.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IFileService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\IFileService.cs",
+              "RelativeDocumentMoniker": "advice.core\\DAL\\IFileService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\DAL\\IFileService.cs",
+              "RelativeToolTip": "advice.core\\DAL\\IFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T11:08:04.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Artitcle.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\Artitcle.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\Artitcle.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\Artitcle.cs",
+              "RelativeToolTip": "advice.core\\Models\\Artitcle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T10:21:32.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\CreateUserDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\CreateUserDto.cs",
+              "RelativeToolTip": "advice.core\\Models\\CreateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T03:31:11.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "RegisterUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\RegisterUserDto.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\RegisterUserDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\RegisterUserDto.cs",
+              "RelativeToolTip": "advice.core\\Models\\RegisterUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T04:15:06.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UpdateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\UpdateUserDto.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\UpdateUserDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\UpdateUserDto.cs",
+              "RelativeToolTip": "advice.core\\Models\\UpdateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T04:17:25.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "advice.core.csproj",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\advice.core.csproj",
+              "RelativeDocumentMoniker": "advice.core\\advice.core.csproj",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\advice.core.csproj",
+              "RelativeToolTip": "advice.core\\advice.core.csproj",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-25T18:18:05.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\LoginModel.cs",
+              "RelativeToolTip": "advice.core\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T18:44:17.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "advice.core",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\advice.core.csproj",
+              "RelativeDocumentMoniker": "advice.core\\advice.core.csproj",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\advice.core.csproj",
+              "RelativeToolTip": "advice.core\\advice.core.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T02:52:48.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UserResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\UserResponseDto.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\UserResponseDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\UserResponseDto.cs",
+              "RelativeToolTip": "advice.core\\Models\\UserResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T04:18:01.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\LoginDto.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\LoginDto.cs",
+              "RelativeToolTip": "advice.core\\Models\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T18:25:11.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\User.cs",
+              "RelativeDocumentMoniker": "advice.core\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\Models\\User.cs",
+              "RelativeToolTip": "advice.core\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T04:10:56.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "advice.core\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\advice.core\\advice.core\\WeatherForecast.cs",
+              "RelativeToolTip": "advice.core\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T04:12:09.422Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
